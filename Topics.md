@@ -2,8 +2,12 @@ _The purpose of this page is to list out topics for pages that we might need in 
 
 ***
 
-* Standards (NIST, ISO, etc.)
 * Technical Docs & Data Sources
 * Laws & Regulations
-* Glossary
+  * OMB-A130
+  * Privacy Act
+  * Foundations for Evidence-Based Policymaking Act of 2018
 * FAQ (For interested agencies)
+* Standards (NIST, ISO, etc.)
+  * NIST 800-53
+* Glossary
