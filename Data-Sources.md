@@ -1,5 +1,3 @@
-# Data Sources
-
 Privacy Impact Assessments (PIAs) and System of Record Notices (SORNs) are the primary sources of data we process and analyze. For Phase 3, we are working with GSA's PIAs and SORNs. 
 
 ## Privacy Impact Assessments (PIAs)
