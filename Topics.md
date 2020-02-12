@@ -2,15 +2,7 @@ _The purpose of this page is to list out topics for pages that we might need in 
 
 ***
 
-* Data Sources
-  * Privacy Impact Assessments (PIAs)
-    * Sources
-    * Formats
-    * Structure and required information
-  * System of Record Notices (SORNs)
-    * Sources
-    * Formats 
-    * Structure and required information
+* [Data Sources](https://github.com/18F/privacy-tools/wiki/Data-Sources)
 * Laws & Regulations
   * OMB-A130, OMB-A108
   * Privacy Act 1974, E-Government Act 2002 (OMB M-03-22)
