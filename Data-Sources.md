@@ -9,7 +9,7 @@ GSA publishes all system PIAs on its website - [GSA PIAs](https://www.gsa.gov/re
 ### Formats
 PDF only
 
-### Structure and required information
+### Structure
 GSA uses a template for PIAs. The sections that we extract information from are:
   * 3.2: Personally Identifiable Information (PII)
   * 1.1: Purpose of collection
@@ -24,7 +24,7 @@ Note: Older PIAs are not in this format, and in some cases the relevant informat
   * [GSA SORNs](https://www.gsa.gov/reference/gsa-privacy-program/systems-of-records-privacy-act/system-of-records-notices-sorns-privacy-act)
 ### Formats
 SORNs are available in both PDF and machine-readable (though not structured) XML.
-### Structure and required information
+### Structure
 These are the sections we extract information from are:
   * `SYSTEM NAME`
   * `CATEGORIES OF RECORDS IN THE SYSTEM`
